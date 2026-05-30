@@ -1,0 +1,8 @@
+.nav-divider {
+  width: 1px;
+  height: 11px;
+  background-color: #ffffff;
+  opacity: 0.6px;
+  display: inline-block;
+  margin: 0 25px;
+}

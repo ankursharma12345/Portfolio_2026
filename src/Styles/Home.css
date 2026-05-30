@@ -1,0 +1,54 @@
+.hero-wrap {
+  height: 90vh;
+  color: white;
+  background-color: #050b18;
+  background-image:
+    radial-gradient(#ffffff33 1px, transparent 1px),
+    radial-gradient(#f6b51e66 1px, transparent 1px),
+    linear-gradient(90deg, #050b18 0%, #071021 50%, #050814 100%);
+  background-size: 80px 80px, 130px 130px, contain;
+  background-position: 0 0, 40px 60px, center;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-wrap .animate {
+  font-size: 30px;
+  margin-top: -6px;
+  margin-bottom: 10px;
+  font-weight: 300;
+  color: #fec544;
+}
+
+.hero-wrap .f-animate {
+  font-size: 120px;
+  margin-bottom: 24px;
+  font-weight: 900;
+  color: #fdfeff;
+  line-height: 1;
+}
+
+.designation {
+  font-size: 36px !important;
+  margin-bottom: 35px;
+  font-weight: 300 !important;
+  color: #a9adb8;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px !important;
+  font-family: Roboto, sans-serif !important;
+  line-height: 1.5em;
+  font-weight: 500 !important;
+  padding: 12px 1.5em;
+  border-radius: 50px;
+  min-width: 170px;
+  border: none;
+  outline: none;
+  transition: all .4s ease;
+  text-transform: capitalize;
+  cursor: pointer
+}

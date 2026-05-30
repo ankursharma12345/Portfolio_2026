@@ -1,0 +1,35 @@
+body {
+  background-color: #0a101e;
+  color: #a9adb8;
+  font-size: 16px;
+  font-family: Inter, sans-serif;
+  font-weight: 400px;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.loader {
+  width: 90px;
+  height: 90px;
+  border: 5px solid #3a414f;
+  border-bottom-color: #fec544;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: spin 1s linear infinite;
+}
+
+.loader-dot {
+  width: 10px;
+  height: 10px;
+  background-color: #fec544;
+  border-radius: 50%;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
